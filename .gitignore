@@ -1,0 +1,23 @@
+node_modules
+dist
+.env
+.env.local
+.env.*.local
+!.env.example
+.DS_Store
+spike/chrome-profile
+spike/chrome-profile2
+e2e/chrome-profile
+e2e/live-profile
+e2e/live-debug-token.txt
+# Secrets / local-only verification artifacts (never commit)
+e2e/rest-verify.mjs
+e2e/node-verify.mjs
+e2e/token-console.log
+e2e/token-console2.log
+e2e/token-profile/
+e2e/diag-profile/
+e2e/*.png
+e2e/*.jpg
+e2e/*.json
+e2e/text-probe.mjs

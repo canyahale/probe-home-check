@@ -1,0 +1,11 @@
+<!doctype html><html><body><script>
+window.__result = (async () => {
+  const r = {};
+  try { r.create = await LanguageModel.create({ expectedInputs: [{type:'text'}] }).then(() => 'created').catch(e => 'ERR: ' + e.name + ' - ' + e.message); }
+  catch(e){ r.create = 'THROW: ' + e.name + ' - ' + e.message; }
+  try { r.summarizerAvail = await Summarizer.availability(); } catch(e){ r.summarizerAvail = 'ERR: ' + String(e); }
+  try { r.createImage = await LanguageModel.create({ expectedInputs: [{type:'text'},{type:'image'}] }).then(() => 'created').catch(e => 'ERR: ' + e.name + ' - ' + e.message); }
+  catch(e){ r.createImage = 'THROW: ' + e.name + ' - ' + e.message; }
+  return r;
+})();
+</script></body></html>

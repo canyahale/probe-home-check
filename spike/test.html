@@ -1,0 +1,13 @@
+<!doctype html><html><body><script>
+window.__result = (async () => {
+  const r = {};
+  r.languageModel = typeof LanguageModel;
+  r.summarizer = typeof Summarizer;
+  r.isSecureContext = window.isSecureContext;
+  if (typeof LanguageModel !== 'undefined') {
+    try { r.availability = await LanguageModel.availability(); } catch(e){ r.availabilityErr = String(e); }
+    try { r.availabilityImage = await LanguageModel.availability({expectedInputs:[{type:'image'}]}); } catch(e){ r.availabilityImageErr = String(e); }
+  }
+  return r;
+})();
+</script></body></html>
