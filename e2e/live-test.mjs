@@ -20,7 +20,11 @@ const PORT = 9226;
 const DEV_PORT = 5173;
 const DEBUG = process.env.LIVE_DEBUG === 'true';
 const PHOTO = path.join(PROJECT, 'e2e/media-generation-live-test-damp-wall-0-cfc9df6c-615f-4db7-a92d-f6a55eb4bb56.jpg');
-const API_KEY = 'AIzaSyAhfPcp7GiBGFQiaUBZjFYrSemvknoj_zk';
+const API_KEY = fs.readFileSync(path.join(PROJECT, '.env'), 'utf8')
+  .match(/^VITE_FIREBASE_API_KEY=(.+)$/m)?.[1]?.trim() ?? '';
+// NOTE: never hardcode the key here. GitHub secret scanning flags the key
+// pattern even though this Firebase web key is public by design (it ships in
+// the site's public bundle); the key lives in .env, which is gitignored.
 const PROJECT_ID = 'probe-home-check-3e84d';
 
 function sleep(ms) { return new Promise((r) => setTimeout(r, ms)); }

@@ -1,6 +1,6 @@
 # Devpost submission draft — Probe: Home Check
 
-**Status:** DRAFT — live hosted URL filled 30 Nov 2026: https://probe-home-check-3e84d.web.app · repo https://github.com/canyahale/probe-home-check · still needs the YouTube video link. Re-check the Devpost gallery before finalising (it was still unpublished on 24 Nov 2026).
+**Status:** DRAFT — live hosted URL filled 30 Nov 2026: https://probe-home-check-3e84d.web.app · repo https://github.com/canyahale/probe-home-check · YouTube video filled 30 Nov 2026 17:24 WAT: https://youtu.be/O_ZK22J0T8M (title "Probe home check", channel AI movie house — verified live via oEmbed + watch page 200). Re-check the Devpost gallery before finalising (it was still unpublished on 24 Nov 2026).
 
 ---
 
