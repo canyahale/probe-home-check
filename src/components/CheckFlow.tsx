@@ -213,7 +213,7 @@ export default function CheckFlow({
         <div className="card p-5">
           <h2 className="text-xl font-bold">Photograph the defect</h2>
           <p className="mt-1 text-sm text-stone-500">
-            One photo of one defect — damp, mould, a crack, peeling paint, a water stain or a leak mark.
+            Take a photo or choose one from your gallery — one photo of one defect: damp, mould, a crack, peeling paint, a water stain or a leak mark.
           </p>
 
           <div className="mt-4">
@@ -223,7 +223,6 @@ export default function CheckFlow({
               ref={fileInputRef}
               type="file"
               accept="image/jpeg,image/png"
-              capture="environment"
               className="input"
               onChange={onFileChange}
             />
