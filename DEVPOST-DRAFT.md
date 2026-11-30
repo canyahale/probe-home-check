@@ -1,6 +1,6 @@
 # Devpost submission draft — Probe: Home Check
 
-**Status:** DRAFT — written 24 Nov 2026 from the verified research. Do not submit as-is: fill in the live hosted URL and the YouTube video link once they exist, and re-check the Devpost gallery before finalising (it was still unpublished on 24 Nov 2026).
+**Status:** DRAFT — live hosted URL filled 30 Nov 2026: https://probe-home-check-3e84d.web.app · repo https://github.com/canyahale/probe-home-check · still needs the YouTube video link. Re-check the Devpost gallery before finalising (it was still unpublished on 24 Nov 2026).
 
 ---
 

@@ -26,7 +26,7 @@ import {
 } from './schema';
 import { demoObservation, demoProgression, demoReport } from './demo';
 
-const CLOUD_MODEL = (import.meta.env.VITE_CLOUD_MODEL as string | undefined) ?? 'gemini-3.8-flash';
+const CLOUD_MODEL = (import.meta.env.VITE_CLOUD_MODEL as string | undefined) ?? 'gemini-3.5-flash-lite';
 
 const observationResponseSchema = Schema.object({
   properties: {
